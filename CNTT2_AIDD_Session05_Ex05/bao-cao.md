@@ -90,6 +90,6 @@ Script dùng `localhost` đồng nhất với địa chỉ Vite mặc định, t
 
 ## 7. Trạng thái nộp bài
 
-Đã có sản phẩm, báo cáo, ai-log theo mẫu, lời giao mới, ảnh và kết quả API. Theo yêu cầu tiếp theo của người nộp, bộ bài được chuẩn bị để commit và push lên nhánh riêng `submission/session05-ex05` trong repository đã chỉ định.
+Đã có sản phẩm, báo cáo, ai-log theo mẫu, lời giao mới, ảnh và kết quả API. Theo yêu cầu của người nộp, bộ bài được đưa lên nhánh `main` trong repository đã chỉ định.
 
 Đã bổ sung kết quả phiên nhận việc độc lập vào ai-log. Hình thức giao lại được mô tả đúng ở mục 6; báo cáo không khẳng định đã mở một hội thoại ChatGPT UI mới.

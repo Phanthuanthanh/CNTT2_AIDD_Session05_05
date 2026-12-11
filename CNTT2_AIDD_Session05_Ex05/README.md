@@ -42,7 +42,7 @@ Kết quả cuối: **19 kiểm tra đạt**, đặt thật cả 3 phòng thành
 
 Repository người dùng cung cấp: https://github.com/Phanthuanthanh/CNTT2_AIDD_Session05_05
 
-Bộ bài đặt trong thư mục `CNTT2_AIDD_Session05_Ex05` trên nhánh `submission/session05-ex05` của repository. `node_modules`, `dist` và database cục bộ được loại trừ bằng `.gitignore`.
+Bộ bài đặt trong thư mục `CNTT2_AIDD_Session05_Ex05` trên nhánh `main` của repository. `node_modules`, `dist` và database cục bộ được loại trừ bằng `.gitignore`.
 
 Sau khi chép thư mục vào repository đã clone, chạy tại thư mục gốc của repository:
 
