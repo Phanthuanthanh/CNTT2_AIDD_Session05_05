@@ -1,0 +1,48 @@
+[
+  {
+    "clickedRoom": "Phòng Họp Sao Mai",
+    "select": {
+      "value": "1",
+      "selectedIndex": 0,
+      "visibleText": "Phòng Sen"
+    }
+  },
+  {
+    "clickedRoom": "Phòng Hội Thảo Titan",
+    "select": {
+      "value": "2",
+      "selectedIndex": 1,
+      "visibleText": "Phòng Trúc"
+    }
+  },
+  {
+    "clickedRoom": "Phòng Sáng Tạo",
+    "select": {
+      "value": "3",
+      "selectedIndex": 2,
+      "visibleText": "Phòng Mai"
+    }
+  },
+  {
+    "clickedRoom": "Phòng Điều Hành",
+    "select": {
+      "value": "1",
+      "selectedIndex": 0,
+      "visibleText": "Phòng Sen"
+    }
+  },
+  {
+    "invalidBookingPayload": {
+      "roomId": "4",
+      "owner": "Nam",
+      "title": "EX05 reproduce invalid room",
+      "date": "2026-12-16",
+      "startTime": "09:00",
+      "endTime": "10:00"
+    }
+  },
+  {
+    "serverAfterSubmit": "Connection failed",
+    "detail": "apiRequestContext.get: connect ECONNREFUSED 127.0.0.1:5191"
+  }
+]

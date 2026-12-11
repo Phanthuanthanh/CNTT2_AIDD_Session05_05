@@ -1,0 +1,23 @@
+Command: npm run build
+Working directory: CNTT2_AIDD_Session05_Ex05/app
+Node.js: v22.19.0
+
+> build
+> vite build
+
+vite v7.1.5 building for production...
+transforming...
+32 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.41 kB | gzip:  0.29 kB
+dist/assets/index-4PNnKuEd.css    3.39 kB | gzip:  1.05 kB
+dist/assets/index-BqhUiX0b.js   195.90 kB | gzip: 61.71 kB
+built in 2.23s
+
+Exit code: 0
+
+Command: npm run verify
+PASS: 10 checks; bookings verified for 3 real rooms.
+Exit code: 0
+Detailed browser/API checks: verification-results.json

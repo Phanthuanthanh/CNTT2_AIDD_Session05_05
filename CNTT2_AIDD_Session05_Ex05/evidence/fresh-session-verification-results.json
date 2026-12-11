@@ -1,0 +1,205 @@
+{
+  "timestamp": "2026-12-11T03:06:47.242Z",
+  "checks": [
+    {
+      "check": "Room names, count and capacities match real GET /api/rooms; mockup content removed",
+      "pass": true
+    },
+    {
+      "check": "Preselected room and real booking saved",
+      "room": {
+        "id": 1,
+        "name": "Phòng Sen",
+        "capacity": 6
+      },
+      "status": 201,
+      "bookingResponse": {
+        "ok": true
+      },
+      "getStatus": 200,
+      "payload": {
+        "roomId": "1",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-1",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "saved": {
+        "id": 10,
+        "roomId": 1,
+        "roomName": "Phòng Sen",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-1",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "pass": true
+    },
+    {
+      "check": "Duplicate booking returns 409 and displays business error",
+      "pass": true
+    },
+    {
+      "check": "Test booking cancelled through real API and absent from active GET; cancelled database row remains",
+      "bookingId": 10,
+      "pass": true
+    },
+    {
+      "check": "Preselected room and real booking saved",
+      "room": {
+        "id": 2,
+        "name": "Phòng Trúc",
+        "capacity": 10
+      },
+      "status": 201,
+      "bookingResponse": {
+        "ok": true
+      },
+      "getStatus": 200,
+      "payload": {
+        "roomId": "2",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-2",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "saved": {
+        "id": 11,
+        "roomId": 2,
+        "roomName": "Phòng Trúc",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-2",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "pass": true
+    },
+    {
+      "check": "Test booking cancelled through real API and absent from active GET; cancelled database row remains",
+      "bookingId": 11,
+      "pass": true
+    },
+    {
+      "check": "Preselected room and real booking saved",
+      "room": {
+        "id": 3,
+        "name": "Phòng Mai",
+        "capacity": 20
+      },
+      "status": 201,
+      "bookingResponse": {
+        "ok": true
+      },
+      "getStatus": 200,
+      "payload": {
+        "roomId": "3",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-3",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "saved": {
+        "id": 12,
+        "roomId": 3,
+        "roomName": "Phòng Mai",
+        "owner": "Nam",
+        "title": "EX05-1796958403987-3",
+        "date": "2030-01-01",
+        "startTime": "09:00",
+        "endTime": "10:00"
+      },
+      "pass": true
+    },
+    {
+      "check": "Test booking cancelled through real API and absent from active GET; cancelled database row remains",
+      "bookingId": 12,
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": 4,
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": true,
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": [
+        1
+      ],
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": {},
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": "1abc",
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Invalid room ID returns 400; server remains available (GET 200)",
+      "roomId": 1.5,
+      "status": 400,
+      "body": {
+        "error": "Phòng không tồn tại"
+      },
+      "pass": true
+    },
+    {
+      "check": "Artificially delayed real GET displays loading state",
+      "simulated": true,
+      "pass": true
+    },
+    {
+      "check": "Simulated rooms API 503 displays error without mockup fallback",
+      "pass": true,
+      "simulated": true
+    },
+    {
+      "check": "Simulated empty API shows empty state and disables booking",
+      "pass": true,
+      "simulated": true
+    },
+    {
+      "check": "Simulated room removed between list and form blocks submit",
+      "pass": true,
+      "simulated": true
+    },
+    {
+      "check": "Mobile 390px has no horizontal overflow; no uncaught browser errors",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}

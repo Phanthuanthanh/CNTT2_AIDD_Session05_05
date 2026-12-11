@@ -1,0 +1,15 @@
+Reproduced on original ex05/app using the browser.
+Click Phòng Điều Hành -> fill title -> submit.
+Request payload roomId: "4"; actual GET /api/rooms contains IDs 1, 2, 3 only.
+
+Error: FOREIGN KEY constraint failed
+    at Server.<anonymous> (ex05/app/server/index.js:50:118)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  code: 'ERR_SQLITE_ERROR',
+  errcode: 787,
+  errstr: 'constraint failed'
+}
+Node.js v22.19.0
+
+Subsequent GET http://127.0.0.1:5191/api/rooms:
+connect ECONNREFUSED 127.0.0.1:5191
